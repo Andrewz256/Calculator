@@ -1,0 +1,11 @@
+# Ignore artifacts:
+dist
+coverage
+# Ignore all HTML files:
+**/*.html
+# Ignore files:
+**/.git
+**/.svn
+**/.hg
+**/node_modules
+./eslint.config.mjs

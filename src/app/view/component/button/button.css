@@ -1,0 +1,16 @@
+.button {
+  width: 7rem;
+  height: 2.3rem;
+  color: var(--link-color-light);
+  background-color: var(--accent-color);
+  border-radius: 0.5rem;
+  border: 1px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.focused {
+  cursor: pointer;
+  background-color: var(--link-color-active);
+}

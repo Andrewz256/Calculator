@@ -1,0 +1,52 @@
+.calc-keyboard {
+  background-color: var(--grey-bg-color);
+  display: grid;
+  gap: 1rem;
+  grid-template:
+    'control-area func-area'
+    'key-area func-area';
+  padding: 2rem;
+  border-radius: 0 0 0.7rem 0.7rem;
+}
+
+.key-area,
+.func-area,
+.control-area {
+  display: grid;
+  gap: 1rem;
+}
+
+.key-area {
+  grid-area: key-area;
+  grid-template: repeat(4, 7rem) / repeat(3, 5.5rem);
+}
+
+.num-keys,
+.func-keys,
+.control-keys {
+  width: 5.5rem;
+  height: 7rem;
+  border: var(--dark-border-color) 1px solid;
+  border-radius: 0.4rem;
+  font-size: 3rem;
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.num-keys:hover,
+.func-keys:hover,
+.control-keys:hover {
+  background-color: var(--accent-color);
+}
+.func-area {
+  grid-area: func-area;
+  grid-template: repeat(4, 7rem) / 5.5rem;
+}
+.func-keys {
+}
+
+.control-area {
+  grid-area: control-area;
+  grid-template: 7rem / repeat(3, 5.5rem);
+}
